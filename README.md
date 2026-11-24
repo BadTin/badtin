@@ -103,24 +103,5 @@ You wouldn’t give nuclear launch codes to a podcast either.
 
 
 
-<details>
-  <summary>--------- i am not here! --------</summary>
 
-| Organisation | Type | GitHub |
-|-------------|------|--------|
-| AiCodeCraft | AI | [AiCodeCraft](https://github.com/AiCodeCraft) |
-| Codey-LAB | PET | [Codey-LAB](https://github.com/Codey-LAB) |
-| Command-n-Conquer | GAME | [Command-n-Conquer](https://github.com/Command-n-Conquer) |
-| EmojiQL | FUN-EDU | [EmojiQL](https://github.com/EmojiQL) |
-| ESOL-License | ESOL | [ESOL-License](https://github.com/ESOL-License) |
-| koeniglichepost | GAME | [koeniglichepost](https://github.com/koeniglichepost) |
-| MiniGreX | SPEECH | [MiniGreX](https://github.com/MiniGreX) |
-| NemesisCyberForce | SEC | [NemesisCyberForce](https://github.com/NemesisCyberForce) |
-| PDF-CVE | SEC-FUN | [PDF-CVE](https://github.com/PDF-CVE) |
-| RustySafe | SECRET | [RustySafe](https://github.com/RustySafe) |
-| SDCPT | SECRET | [SDCPT](https://github.com/SDCPT) |
-| System-Hell-Provocation | SATIRE | [System-Hell-Provocation](https://github.com/System-Hell-Provocation) |
-| Wall-of-Shames | ANTI-FRAUD | [Wall-of-Shames](https://github.com/Wall-of-Shames) |
-
-</details>
 
